@@ -1,0 +1,221 @@
+# ── Обновлено 2026-11-20: живые (пост ≤14 дней), ≥300 подписчиков, ≥40% постов — вакансии, есть DA/DS-вакансии ──
+# формат: username   # подписчики, доля вакансий, число DA/DS-вакансий в последних 40 постах
+
+data_engineer_jobs          # 3k, vac=0.56, dads=8, tier=1
+de_rabota                   # 5k, vac=0.38, dads=2, tier=1
+dataeng_jobs                # 2k, vac=0.72, dads=2, tier=1
+data_vacancies              # не проверен
+datajob                     # 15k, vac=0.61, dads=12, tier=1
+analysts_hunter             # не проверен
+analysts_jobs               # 0k, vac=0.82, dads=31, tier=1
+datasciencejobs             # 22k, vac=0.68, dads=4, tier=1
+ai_jobs                     # не проверен
+remote_ai_jobs              # 8k, vac=0.47, dads=0, tier=2
+aiml_jobs                   # не проверен
+ai_vacancies                # не проверен
+llm_jobs                    # 0k, vac=0.74, dads=4, tier=1
+ai_engineer_jobs            # 0k, vac=1.0, dads=3, tier=1
+young_relocate              # 53k, vac=0.56, dads=4, tier=1
+evacuatejobs                # 140k, vac=0.93, dads=3, tier=1
+youritjob                   # 38k, vac=0.68, dads=6, tier=1
+serbia_jobs                 # не проверен
+cyithr                      # 21k, vac=0.93, dads=1, tier=1
+it_jobs_georgia             # не проверен
+dubai_it_jobs               # не проверен
+python_jobs                 # не проверен
+data_hr                     # 11k, vac=0.57, dads=9, tier=1
+devops_engineer_vacancy     # не проверен
+python_job                  # не проверен
+datajobskg                  # 0k, vac=0.53, dads=2, tier=1
+gocareers                   # 78k, vac=0.95, dads=1, tier=1
+A_ComboTech                 # не проверен
+job_python                  # 23k, vac=0.25, dads=2, tier=1
+offersanalysis              # 6k, vac=0.12, dads=4, tier=1
+datajobskz                  # 4k, vac=0.93, dads=7, tier=1
+uzpythonjobs                # 2k, vac=0.59, dads=3, tier=1
+Pythonist_Jobs              # 1k, vac=1.0, dads=2, tier=1
+python_djangojobs           # 15k, vac=0.39, dads=5, tier=1
+datajobschannel             # 12k, vac=0.62, dads=4, tier=1
+python_vakansii_jobs        # 10k, vac=0.82, dads=0, tier=2
+pythonpythonjobs            # 7k, vac=0.45, dads=0, tier=2
+opento_data                 # 7k, vac=0.54, dads=9, tier=1
+data_science_ml_vakansii    # 5k, vac=0.82, dads=14, tier=1
+ai_rabota                   # 3k, vac=0.45, dads=5, tier=1
+Relocated_job               # 2k, vac=0.42, dads=2, tier=1
+sql_jobs_channel            # 1k, vac=0.65, dads=4, tier=1
+analitik_dannyh_vakansii    # 0k, vac=0.88, dads=32, tier=1
+data_engineer_vakansii      # 0k, vac=0.95, dads=2, tier=1
+datajobs_cy                 # 0k, vac=0.77, dads=8, tier=1
+datascienceml_jobs          # 21k, vac=0.5, dads=9, tier=1
+job_analyst_datascience     # 5k, vac=0.47, dads=9, tier=1
+analitiki_rabota            # 2k, vac=0.38, dads=3, tier=1
+biznes_analitik_vakansii    # 1k, vac=0.85, dads=14, tier=1
+vakansii_ai                 # 14k, vac=0.62, dads=2, tier=1
+datasciencej                # 8k, vac=0.6, dads=17, tier=1
+HR_Analytics_Jobs           # 7k, vac=0.8, dads=4, tier=1
+ingamejob_analytics         # 0k, vac=0.57, dads=14, tier=1
+data_secrets_career         # 7k, vac=0.28, dads=4, tier=1
+Rabotar_Vakansii            # 10k, vac=0.78, dads=21, tier=1
+Vakansii_Rabotaj            # 5k, vac=0.78, dads=21, tier=1
+Vakansiim_Rabota            # 5k, vac=0.78, dads=21, tier=1
+jobs_juniors_remote         # 30k, vac=0.44, dads=2, tier=1
+job_for_relocation          # 14k, vac=0.7, dads=2, tier=1
+jobs_in_it_remoute          # 8k, vac=0.78, dads=0, tier=2
+data_analystjobs            # 3k, vac=0.43, dads=10, tier=1
+it_vacancy_relocation       # 19k, vac=0.65, dads=3, tier=1
+relocate_de                 # 0k, vac=0.82, dads=6, tier=1
+vakansii_rabotats           # 10k, vac=0.8, dads=1, tier=1
+Vakansiif_Rabota            # 6k, vac=0.8, dads=1, tier=1
+relocateme                  # 34k, vac=0.42, dads=0, tier=2
+theyseeku_it                # 9k, vac=0.5, dads=1, tier=1
+kzjumys                     # 4k, vac=0.7, dads=0, tier=2
+Vakansii_Rabotae            # 6k, vac=0.65, dads=0, tier=2
+ml_data_science_job         # 2k, vac=0.65, dads=10, tier=1
+ml_ds_ai_jobs               # 25k, vac=0.9, dads=9, tier=1
+fintech_vacancy             # 6k, vac=0.76, dads=9, tier=1
+dsml_jobs                   # 1k, vac=0.95, dads=9, tier=1
+ml_jobs_kz                  # 11k, vac=0.93, dads=8, tier=1
+dsproglib                   # 18k, vac=0.18, dads=6, tier=1
+workitkz                    # 36k, vac=0.9, dads=5, tier=1
+it_jobs_kz                  # 9k, vac=0.95, dads=5, tier=1
+af_job_board                # 3k, vac=0.2, dads=5, tier=1
+ml_log_jobs                 # 2k, vac=0.69, dads=4, tier=1
+unicode_jobs                # 0k, vac=0.9, dads=4, tier=1
+hireproproduct              # 24k, vac=0.79, dads=3, tier=1
+young_gamedev               # 19k, vac=0.67, dads=3, tier=1
+rfoundersjobs               # 8k, vac=0.51, dads=3, tier=1
+opento_cyprus               # 6k, vac=0.74, dads=3, tier=1
+digital_hr                  # 31k, vac=0.74, dads=2, tier=1
+proglib_jobs                # 9k, vac=0.54, dads=2, tier=1
+igaming_lenkep              # 3k, vac=0.56, dads=2, tier=1
+it_igaming                  # 1k, vac=0.62, dads=2, tier=1
+young_june                  # 77k, vac=0.3, dads=1, tier=1
+juniors_rabota_jobs         # 69k, vac=0.36, dads=1, tier=1
+sqlhub                      # 36k, vac=0.26, dads=1, tier=1
+workingincrypto             # 28k, vac=0.85, dads=1, tier=1
+rabota_v_gamedeve           # 26k, vac=0.74, dads=1, tier=1
+careers_crypto              # 26k, vac=0.75, dads=1, tier=1
+devkg                       # 22k, vac=0.95, dads=1, tier=1
+crypto_vacancy_web3         # 21k, vac=0.75, dads=1, tier=1
+devs_it                     # 19k, vac=0.47, dads=1, tier=1
+vakankz                     # 16k, vac=0.72, dads=1, tier=1
+job_web3                    # 11k, vac=0.38, dads=1, tier=1
+opento_crypto               # 9k, vac=0.68, dads=1, tier=1
+arbitans                    # 7k, vac=0.6, dads=1, tier=1
+cryptovakansii              # 5k, vac=0.68, dads=1, tier=1
+itjobsfeed                  # 2k, vac=0.72, dads=1, tier=1
+startup_job_russia          # 2k, vac=0.68, dads=1, tier=1
+wantapply_marketing         # 1k, vac=0.64, dads=1, tier=1
+workituzb                   # 0k, vac=0.87, dads=1, tier=1
+jobs_it_data_science_coding_tech# 27k, vac=0.75, dads=0, tier=2
+dsgn_vacancies              # 24k, vac=0.67, dads=0, tier=2
+junior_designers            # 20k, vac=0.62, dads=0, tier=2
+serbiawork                  # 19k, vac=0.8, dads=0, tier=2
+aseanworks                  # 19k, vac=0.95, dads=0, tier=2
+betting_job                 # 13k, vac=0.61, dads=0, tier=2
+igaming_hunter              # 12k, vac=0.78, dads=0, tier=2
+remote_jobsz                # 9k, vac=0.62, dads=0, tier=2
+rabota_marketing_juniors    # 8k, vac=0.68, dads=0, tier=2
+serbia_vacancies            # 8k, vac=0.85, dads=0, tier=2
+juniors_managers_jobs       # 7k, vac=0.7, dads=0, tier=2
+vacancies_dsgn              # 7k, vac=0.68, dads=0, tier=2
+novost02                    # 6k, vac=0.51, dads=0, tier=2
+vacankz1                    # 5k, vac=0.59, dads=0, tier=2
+businessjur                 # 5k, vac=0.85, dads=0, tier=2
+habvacan                    # 5k, vac=0.41, dads=0, tier=2
+novomoney                   # 5k, vac=0.45, dads=0, tier=2
+reksara                     # 4k, vac=0.61, dads=0, tier=2
+vakansii_biisk              # 4k, vac=0.68, dads=0, tier=2
+rabotaryaz                  # 4k, vac=0.54, dads=0, tier=2
+astrahancy                  # 3k, vac=0.42, dads=0, tier=2
+rabotula                    # 3k, vac=0.54, dads=0, tier=2
+burabaibor                  # 3k, vac=0.54, dads=0, tier=2
+igamingoffice               # 3k, vac=0.87, dads=0, tier=2
+itworkkz                    # 3k, vac=0.57, dads=0, tier=2
+voronwo                     # 3k, vac=0.66, dads=0, tier=2
+samaruss                    # 3k, vac=0.64, dads=0, tier=2
+wantapply_analytics         # 1k, vac=0.5, dads=15, tier=1
+it_vakansii_jobs            # 101k, vac=0.35, dads=3, tier=1
+changellenge                # 47k, vac=0.25, dads=2, tier=1
+toplevel_job                # 20k, vac=0.74, dads=2, tier=1
+wantapply_managers          # 2k, vac=0.47, dads=2, tier=1
+jobofferinside              # 12k, vac=0.88, dads=1, tier=1
+aivacancychannel            # 8k, vac=0.58, dads=1, tier=1
+software_testing_jobs0      # 6k, vac=0.71, dads=1, tier=1
+lenkep_global               # 0k, vac=0.95, dads=1, tier=1
+neurotechjobs               # 0k, vac=0.54, dads=1, tier=1
+arbitrazh_vakansii_rabota   # 29k, vac=0.57, dads=0, tier=2
+design_jobs_uxui            # 26k, vac=0.56, dads=0, tier=2
+hrremote_rff                # 5k, vac=0.55, dads=0, tier=2
+jtbl_vacancy                # 7k, vac=0.97, dads=10, tier=1
+igaming_work                # 17k, vac=0.97, dads=1, tier=1
+x5_tech                     # 10k, vac=0.25, dads=1, tier=1
+juniors_intern_developers   # 4k, vac=0.72, dads=0, tier=2
+peersglobaljobs             # 5k, Peers Global Jobs: strategy/product/AI, текстовые посты (картинки — реклама)
+workshopjobs                # 9k, Воркшоп | Вакансии: скрины LinkedIn + ссылка lnkd.in, ocr
+linked_jobs                 # 8k, LinkedIn Jobs: скрины LinkedIn + lnkd.in, RU-рекрутеры, ~3 DA/DS в месяц, ocr
+jobfeeds                    # 3k, Работница: текстовый агрегатор IT-вакансий, редкий (10 постов/мес), есть DA/DS
+jobs204                     # 23k, Remote Jobs — Daily LinkedIn Picks: англ., весь мир, ~40 постов/день, DS/DA ~15%
+nodatanojobs                # 5k, vac=0.75, dads=29, tier=1
+web3hiring                  # 60k, vac=0.8, dads=11, tier=1
+runello_rus_datascience     # 12k, vac=0.25, dads=8, tier=1
+pizdatascience              # 32k, vac=0.19, dads=6, tier=1
+bigtechjobs                 # 14k, vac=0.41, dads=5, tier=1
+g_jobchannel                # 18k, vac=0.44, dads=4, tier=1
+products_jobs_projects      # 8k, vac=0.57, dads=4, tier=1
+it_hub_jobs_remote          # 2k, vac=0.53, dads=4, tier=1
+seohr                       # 25k, vac=0.81, dads=3, tier=1
+hr_itwork                   # 11k, vac=0.5, dads=3, tier=1
+web30job                    # 7k, vac=0.8, dads=3, tier=1
+remocatedevs                # 4k, vac=0.93, dads=3, tier=1
+workayte                    # 13k, vac=0.85, dads=2, tier=1
+devzonegd                   # 8k, vac=0.78, dads=2, tier=1
+aitujobs                    # 6k, vac=0.64, dads=2, tier=1
+gamedevjobs_pub             # 0k, vac=0.73, dads=2, tier=1
+freelancce                  # 68k, vac=0.8, dads=1, tier=1
+refer_me_it                 # 31k, vac=0.67, dads=1, tier=1
+cryptoheadhunter            # 20k, vac=0.7, dads=1, tier=1
+dejob_global                # 16k, vac=1.0, dads=1, tier=1
+backend_frontend_jobs       # 10k, vac=0.68, dads=1, tier=1
+rabota_cryptos              # 9k, vac=0.68, dads=1, tier=1
+python_jbs                  # 7k, vac=0.7, dads=1, tier=1
+qa_jobs_rabota              # 5k, vac=0.57, dads=1, tier=1
+qa_find_dreamoffer          # 0k, vac=0.95, dads=1, tier=1
+udafrii                     # 57k, vac=0.88, dads=0, tier=2
+bishkekcareer               # 40k, vac=0.72, dads=0, tier=2
+moscowjobforyou             # 36k, vac=0.66, dads=0, tier=2
+udalenno_podrabotka         # 29k, vac=0.48, dads=0, tier=2
+vakansii_rabotau            # 26k, vac=0.45, dads=0, tier=2
+uzdev_jobs                  # 26k, vac=0.61, dads=0, tier=2
+workfordesigner             # 25k, vac=0.75, dads=0, tier=2
+astya_r                     # 24k, vac=0.69, dads=0, tier=2
+talentmove_channel          # 12k, vac=0.95, dads=0, tier=2
+work_freelance_remotely     # 9k, vac=0.54, dads=0, tier=2
+marketing_rabota_jobs       # 9k, vac=0.68, dads=0, tier=2
+biznesinalogi_vacancy       # 6k, vac=0.6, dads=0, tier=2
+design_ai_jobs              # 5k, vac=0.49, dads=0, tier=2
+rabota_kripta               # 3k, vac=0.71, dads=0, tier=2
+devkz_jobs                  # 25k, vac=0.88, dads=3, tier=1
+newhrvacancies              # 2k, vac=0.55, dads=3, tier=1
+gamedev_and_tech_vacancy    # 10k, vac=0.67, dads=2, tier=1
+opento_igaming              # 13k, vac=0.71, dads=1, tier=1
+sb_ai_lab                   # 2k, vac=0.38, dads=1, tier=1
+ai_vakansiiq                # 1k, vac=0.5, dads=1, tier=1
+birzha_frilansaq            # 1k, vac=0.55, dads=1, tier=1
+huggabletalents             # 136k, vac=0.57, dads=0, tier=2
+rueventjob                  # 94k, vac=0.72, dads=0, tier=2
+mediabuyers_lenkep          # 3k, vac=0.89, dads=0, tier=2
+
+# ── добавлено 2026-11-20: поиск по удалёнке ──
+opento_relocate             # 53k, vac=0.6, dads=6, tier=1; удалёнка 88%, DA/DS-ремоут 21%
+findmyremote_europe         # 0k, vac=0.1, dads=3, tier=1; Remote Jobs in Europe, DA/DS-ремоут 75%, маленький
+montenegro_it_jobs          # 6k, vac=0.49, dads=3, tier=1; удалёнка 78%, DA/DS-ремоут 17%
+jobs_global_startups        # 13k, vac=0.65, dads=0, tier=2; Work in Startups Remote, удалёнка 81%, DA/DS редко
+getitrussia                 # 22k, vac=0.78, dads=6, tier=1; Get IT, удалёнка 61%, РФ 23%
+
+# ── добавлено 2026-11-23: каналы под AI/LLM Engineer (тег ai) ──
+nlp_jobs                    # ai; 2k, vac=0.72; AI/NLP/LLM: 28 AI-вакансий из 40, 17 remote, 23 с контактом
+rabota_v_ii                 # ai; 2k, vac=0.8; Работа в ИИ: 14 AI-вакансий, 11 remote, контактов мало
+neirosetiwork               # ai; 13k, vac=0.68; Нейросети/AI вакансии: 5 AI из 37, 3 remote
+ai_vacancy                  # ai; 1k, vac=0.75; Вакансии AI и нейросети: 3 AI из 42, все remote
+opento_dev                  # ai; 10k, vac=0.62; Dev Jobs за рубежом: 3 AI из 30, международные

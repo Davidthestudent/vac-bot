@@ -1,0 +1,12 @@
+telethon>=1.36
+anthropic>=0.40
+python-dotenv>=1.0
+pandas>=2.0
+openpyxl>=3.1
+requests>=2.31
+beautifulsoup4>=4.12
+lxml>=5.0
+feedparser>=6.0
+ocrmac>=1.0        # OCR скриншотов через Apple Vision (только macOS)
+playwright>=1.45   # apply_web.py: автозаполнение форм (после установки: python -m playwright install chromium)
+pyyaml>=6.0

@@ -1,0 +1,90 @@
+# ── Профиль dpm (David · Product Manager AI/Data): каналы те же, что у po, обновлено 2026-11-24 ──
+# формат: username   # подписчики, доля вакансий (vac), число вакансий нужной роли (dads) в последних 40 постах; слово `ocr` включает OCR скриншотов
+
+af_job_board                # 3k, vac=0.22, dads=2, contact=0.0, tier=0
+bigtechjobs                 # 14k, vac=0.38, dads=0, contact=0.0, tier=0
+careernoborders             # 1.6k
+changellenge                # 52k, vac=0.12, dads=0, contact=0.0, tier=0
+cyithr                      # 21k, vac=0.62, dads=0, contact=0.76, tier=2
+daleedigital                # 2k, vac=0.33, dads=0, contact=0.0, tier=0
+de_rabota                   # 5k, vac=0.33, dads=0, contact=0.92, tier=0
+dejob_global                # 16k, vac=0.97, dads=0, contact=0.41, tier=2
+evacuatejobs                # 141k, vac=0.83, dads=2, contact=0.03, tier=1
+findmyremote_europe         # 0k, vac=0.07, dads=3, contact=0.0, tier=1
+fintech_vacancy             # 6k, vac=0.72, dads=2, contact=0.57, tier=1
+g_jobchannel                # 18k, vac=0.46, dads=2, contact=0.0, tier=1
+getitrussia                 # 22k, vac=0.8, dads=0, contact=0.97, tier=2
+gocareers                   # 77k, vac=0.95, dads=0, contact=0.0, tier=2
+hireproproduct              # 25k, vac=0.78, dads=19, contact=0.39, tier=1
+it_hub_jobs_remote          # 2k, vac=0.35, dads=0, contact=0.57, tier=0
+it_jobs_georgia             # не проверен
+it_vacancy_relocation       # 19k, vac=0.6, dads=1, contact=0.75, tier=1
+it_vakansii_jobs            # 102k, vac=0.21, dads=3, contact=0.38, tier=1
+itjobsfeed                  # 3k, vac=0.57, dads=2, contact=0.57, tier=1
+job_for_relocation          # 18k, vac=0.65, dads=8, contact=0.58, tier=1
+jobfeeds                    # 3k, Работница: текстовый агрегатор IT-вакансий, редкий (10 постов/мес), есть DA/DS
+jobofferinside              # 12k, vac=0.88, dads=4, contact=0.0, tier=1
+jobs204                     # 23k, Remote Jobs — Daily LinkedIn Picks: англ., весь мир, ~40 постов/день, DS/DA ~15%
+jobs_global_startups        # 13k, vac=0.68, dads=1, contact=0.22, tier=1
+jobs_in_it_remoute          # 8k, vac=0.82, dads=2, contact=0.0, tier=1
+jtbl_vacancy                # 7k, vac=0.93, dads=1, contact=0.68, tier=1
+lenkep_global               # 1k, vac=1.0, dads=7, contact=0.03, tier=1
+linked_jobs                 # 8k, LinkedIn Jobs: скрины LinkedIn + lnkd.in, RU-рекрутеры, ~3 DA/DS в месяц, ocr
+montenegro_it_jobs          # 6k, vac=0.49, dads=2, contact=1.0, tier=1
+opento_cyprus               # 6k, vac=0.72, dads=11, contact=0.41, tier=1
+opento_relocate             # 53k, vac=0.55, dads=9, contact=0.55, tier=1
+peersglobaljobs             # 5k, Peers Global Jobs: strategy/product/AI, текстовые посты (картинки — реклама)
+products_jobs_projects      # 8k, vac=0.55, dads=18, contact=0.14, tier=1
+proglib_jobs                # 9k, vac=0.42, dads=0, contact=0.06, tier=2
+Rabotar_Vakansii            # 10k, vac=0.72, dads=0, contact=0.07, tier=2
+refer_me_it                 # 31k, vac=0.69, dads=1, contact=0.14, tier=1
+relocate_de                 # 0k, vac=0.95, dads=3, contact=0.0, tier=1
+Relocated_job               # 2k, vac=0.42, dads=14, contact=0.12, tier=1
+relocateme                  # 34k, vac=0.4, dads=0, contact=0.0, tier=2
+remote_jobsz                # 9k, vac=0.42, dads=0, contact=0.76, tier=2
+rff_channel                 # 17k, 57%  Recruitment for Friends
+rfoundersjobs               # 9k, vac=0.32, dads=3, contact=0.5, tier=1
+serbia_jobs                 # не проверен
+serbia_vacancies            # 8k, vac=0.8, dads=0, contact=0.28, tier=2
+serbiawork                  # 19k, vac=0.9, dads=1, contact=0.83, tier=1
+startup_job_russia          # 2k, vac=0.68, dads=1, contact=0.89, tier=1
+talentmove_channel          # 12k, vac=0.95, dads=7, contact=0.0, tier=1
+theyseeku_it                # 9k, vac=0.38, dads=1, contact=0.0, tier=1
+top_rel                     # 2k, vac=0.51, dads=0, contact=0.95, tier=0
+toplevel_job                # 21k, vac=0.59, dads=1, contact=0.91, tier=1
+unicode_jobs                # 0k, vac=0.9, dads=0, contact=0.97, tier=0
+vakansii_rabotats           # 10k, vac=0.72, dads=0, contact=0.0, tier=2
+Vakansiif_Rabota            # 6k, vac=0.72, dads=0, contact=0.0, tier=2
+workayte                    # 13k, vac=0.93, dads=5, contact=1.0, tier=1
+workshopjobs                # 9k, Воркшоп | Вакансии: скрины LinkedIn + ссылка lnkd.in, ocr
+x5_tech                     # 11k, vac=0.2, dads=0, contact=0.0, tier=0
+young_relocate              # 53k, vac=0.55, dads=9, contact=0.55, tier=1
+youritjob                   # 39k, vac=0.68, dads=5, contact=0.38, tier=1
+zarubezhom_jobs             # не проверен
+product_jobs                # 37k, vac=0.65, dads=19, contact=0.92, tier=1
+productjobgo                # 23k, vac=0.36, dads=12, contact=0.69, tier=1
+wantapply_managers          # 2k, vac=0.8, dads=18, contact=0.19, tier=1
+careerpump                  # 18k, vac=0.18, dads=3, contact=0.6, tier=1
+product_manager_vakansii    # 1k, vac=0.95, dads=35, contact=0.05, tier=1
+gamedev_and_tech_vacancy    # 10k, vac=0.74, dads=3, contact=0.79, tier=1
+rabota_jobs_rukovoditeli    # 0k, vac=0.84, dads=3, contact=0.44, tier=1
+jobs_product_managers       # 4k, vac=0.65, dads=22, contact=0.04, tier=1
+huggabletalents             # 136k, vac=0.66, dads=2, contact=0.3, tier=1
+design_jobs_uxui            # 26k, vac=0.5, dads=2, contact=0.25, tier=1
+projects_hcareers_jobs      # 1k, vac=0.97, dads=38, contact=0.0, tier=1
+hcareers_jobs_product       # 0k, vac=0.95, dads=34, contact=0.0, tier=1
+juniors_managers_jobs       # 7k, vac=0.65, dads=26, contact=0.0, tier=1
+jobs_project_managers       # 3k, vac=0.6, dads=20, contact=0.0, tier=1
+jobs_pm                     # 5k, vac=0.8, dads=16, contact=0.0, tier=1
+notificajobs_management     # 1k, vac=0.45, dads=14, contact=0.0, tier=1
+vakansiil_rabota            # 11k, vac=0.65, dads=10, contact=0.0, tier=1
+vakansii_rabotah            # 6k, vac=0.68, dads=9, contact=0.0, tier=1
+opento_data                 # 7k, vac=0.64, dads=4, contact=0.16, tier=1
+wantapply_marketing         # 1k, vac=0.75, dads=4, contact=0.17, tier=1
+job_security_council_pmet   # 30k, vac=0.95, dads=3, contact=0.0, tier=1
+opento_dev                  # 11k, vac=0.6, dads=2, contact=0.12, tier=1
+igaming_work                # 19k, vac=0.95, dads=1, contact=0.0, tier=1
+hrbureau                    # 11k, vac=0.34, dads=1, contact=0.0, tier=1
+remocatedevs                # 4k, vac=0.86, dads=1, contact=0.0, tier=1
+rabota_marketing_juniors    # 8k, vac=0.62, dads=0, contact=0.0, tier=2
+hrremote_rff                # 6k, vac=0.61, dads=0, contact=0.04, tier=2

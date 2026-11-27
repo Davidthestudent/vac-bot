@@ -1,0 +1,38 @@
+# ── секреты и Telegram-сессии: никогда не коммитить ──
+.env
+sessions/
+*.session
+*.session-journal
+
+# ── персональные данные (CV, резюме, таблицы с контактами) ──
+# Для приватного репозитория можно убрать этот блок, чтобы хранить и данные профилей.
+profiles/*/*.pdf
+profiles/*/resume.txt
+profiles/*/vacancies.xlsx
+profiles/*/web_vacancies.xlsx
+applications_mail.xlsx
+
+# ── состояние и кэши: пересоздаются при запуске ──
+profiles/*/state.json
+profiles/*/watch_state.json
+profiles/*/watch_entities.json
+profiles/*/watch_pending.json
+profiles/*/channel_scores.json
+profiles/*/channel_candidates.json
+.responder.lock
+.watch.lock
+*.log
+nohup.out
+
+# ── Python / macOS / Excel ──
+__pycache__/
+*.pyc
+.DS_Store
+~$*.xlsx
+profiles/*/applicant.yaml
+profiles/*/apply_screens/
+profiles/*/*.xlsx
+
+profiles/*/apply_results.jsonl
+profiles/*/cv_*.html
+profiles/*/*.pdf

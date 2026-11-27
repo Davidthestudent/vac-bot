@@ -1,0 +1,25 @@
+# Шаблон отклика на AI-вакансии (профиль ai). Автоподстановка: {title} {company_part}
+#   {company_part} = " в {company}" / " at {company}" если компания известна, иначе пусто.
+# TG — Telegram (вместе с PDF-резюме), EN — если вакансия на английском, EMAIL / EMAIL_EN — письмо на почту.
+
+=== TG ===
+Привет! Отклик на вакансию: {title}{company_part}. Прикрепляю CV.
+
+=== EN ===
+Hi! Applying for the {title} role{company_part}. CV attached.
+
+=== EMAIL ===
+Здравствуйте!
+
+Отклик на вакансию: {title}{company_part}. CV во вложении.
+
+Давид Зундуев
+Telegram: @dazunduev
+
+=== EMAIL_EN ===
+Hello!
+
+Applying for the {title} role{company_part}. CV attached.
+
+David Zunduev
+Telegram: @dazunduev

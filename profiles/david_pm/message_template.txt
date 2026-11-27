@@ -1,0 +1,39 @@
+# Шаблон отклика профиля dpm (David → Product Manager AI/Data). Автоподстановка: {title} {company_part}
+
+=== TG ===
+Привет! Отклик на вакансию: {title}{company_part}.
+
+4+ года веду AI- и data-продукты в healthcare и финтехе от discovery до прода: сейчас в AMEX HealthCare отвечаю за качество и adoption AI-скрайба (метрики с врачами, A/B-тесты моделей, дашборды), запустил продукт обработки медицинских документов, который экономит 500+ часов в месяц, и агентный классификатор с ростом точности с 65% до 85%. До этого продукт антифрод-мониторинга в Banco PLATA (precision 15% → 25%) и предсказание no-show в Medvidi (−18% пропущенных визитов). SQL и Python на уровне, чтобы считать метрики самому.
+
+CV во вложении.
+
+=== EN ===
+Hi! I'm applying for the {title} role{company_part}.
+
+4+ years shipping AI and data products in healthcare and fintech, from discovery to production: at AMEX HealthCare I own quality and adoption of a production AI scribe (metrics defined with clinicians, A/B tests of models, dashboards), launched a document intelligence product saving 500+ working hours a month and an agent-based classifier that lifted accuracy from 65% to 85%. Before that: the antifraud monitoring product at Banco PLATA (precision 15% → 25%) and a no-show prediction product at Medvidi (−18% missed appointments). Hands-on with SQL and Python, so I measure impact myself. Based in Vienna, open to remote and hybrid roles in the EU.
+
+CV attached.
+
+=== EMAIL ===
+Здравствуйте!
+
+Отклик на вакансию: {title}{company_part}.
+
+4+ года веду AI- и data-продукты в healthcare и финтехе от discovery до прода: сейчас в AMEX HealthCare отвечаю за качество и adoption AI-скрайба (метрики с врачами, A/B-тесты моделей, дашборды), запустил продукт обработки медицинских документов, который экономит 500+ часов в месяц, и агентный классификатор с ростом точности с 65% до 85%. До этого продукт антифрод-мониторинга в Banco PLATA (precision 15% → 25%) и предсказание no-show в Medvidi (−18% пропущенных визитов). SQL и Python на уровне, чтобы считать метрики самому.
+
+CV во вложении.
+
+Давид Зундуев
+Telegram: @dazunduev
+
+=== EMAIL_EN ===
+Hello!
+
+I'm applying for the {title} role{company_part}.
+
+4+ years shipping AI and data products in healthcare and fintech, from discovery to production: at AMEX HealthCare I own quality and adoption of a production AI scribe (metrics defined with clinicians, A/B tests of models, dashboards), launched a document intelligence product saving 500+ working hours a month and an agent-based classifier that lifted accuracy from 65% to 85%. Before that: the antifraud monitoring product at Banco PLATA (precision 15% → 25%) and a no-show prediction product at Medvidi (−18% missed appointments). Hands-on with SQL and Python, so I measure impact myself. Based in Vienna, open to remote and hybrid roles in the EU.
+
+CV attached.
+
+David Zunduev
+Telegram: @dazunduev

@@ -1,0 +1,17 @@
+# Ядро каналов с историей ответов рекрутёров (анализ 2026-11-19). python watch.py --join-core подпишет
+# аккаунт наблюдателя на них, и посты оттуда будут приходить мгновенно, а не раз в N минут.
+datasciencejobs          # 88% ответов, 1 собес
+analysts_jobs            # 73% ответов, 1 собес
+analysts_hunter          # 69% ответов, 1 собес
+itjobsfeed               # 54% ответов, 1 собес, самый объёмный
+data_engineer_jobs       # 55% ответов
+aivacancychannel         # 57% ответов
+datajobschannel          # 50% ответов, 1 собес
+datascienceml_jobs       # 100% ответов, 1 собес
+python_jobs              # 2 собеса
+cyithr                   # 38% ответов, 2 собеса
+jtbl_vacancy             # 100% ответов
+analitik_dannyh_vakansii
+opento_data
+workshopjobs             # скрины, ocr
+linked_jobs              # скрины, ocr
