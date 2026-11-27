@@ -1,7 +1,7 @@
 """
 Поиск и проверка Telegram-каналов с вакансиями для профиля (--profile pa | ai | hr).
 
-  python find_channels.py --profile ai                 # hr_session, добрать profiles/ai_engineer/channels.txt до 200 каналов
+  python find_channels.py --profile ai                 # second_session, добрать profiles/ai_engineer/channels.txt до 200 каналов
   python find_channels.py --profile pa --target 250 --session job_parser_session
   python find_channels.py --profile pa --rescore       # перепроверить уже известные каналы
 
@@ -154,7 +154,7 @@ async def score_channel(client, entity, username: str) -> dict:
 async def main():
     p = argparse.ArgumentParser()
     p.add_argument("--profile", default=None, help="pa | ai | hr (читается в profiles.get_profile)")
-    p.add_argument("--session", default="hr_session", help="файл сессии в sessions/")
+    p.add_argument("--session", default="second_session", help="файл сессии в sessions/")
     p.add_argument("--target", type=int, default=200)
     p.add_argument("--rescore", action="store_true")
     p.add_argument("--max-resolves", type=int, default=150, help="лимит сетевых резолвов username за запуск (защита от FloodWait)")

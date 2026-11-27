@@ -17,7 +17,7 @@ load_dotenv()
 # ── PROFILE ───────────────────────────────────────────────────────────────────
 # python vac_bot.py --profile pa   → Product / Data Analyst, Data Scientist (David)   profiles/product_analyst/
 # python vac_bot.py --profile ai   → AI / LLM / ML Engineer (David)                    profiles/ai_engineer/
-# python vac_bot.py --profile hr   → HR / Recruiting, только удалёнка (Alina)         profiles/hr_recruiting/
+# python vac_bot.py --profile hr   → HR / Recruiting, только удалёнка another user         profiles/hr_recruiting/
 # Флаги: --rescan-days N (перечитать N дней, игнорируя state), --ocr-all (OCR скриншотов во всех каналах)
 PROFILE = get_profile()
 

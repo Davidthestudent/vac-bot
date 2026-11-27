@@ -63,4 +63,4 @@ Detailed Russian documentation: [docs/README.ru.md](docs/README.ru.md).
 
 ## Status
 
-Personal tool, actively used. Numbers from the last two weeks of running it: ~1 400 vacancies scanned per profile, ~130 applications sent, every one approved by hand before sending.
+Personal tool, actively used since autumn 2026: about 1 400 vacancies collected in the analyst profile alone and roughly 300 applications sent across profiles. Telegram replies go out only after I approve the card; web-form batches run under the guardrails above and are reviewed from the results log.

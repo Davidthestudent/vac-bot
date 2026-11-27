@@ -3,7 +3,7 @@
 
   python responder.py --profile pa    → Product / Data Analyst (David): текст из hooks.py (набор pa), TG или email, CV из profiles/product_analyst/
   python responder.py --profile ai    → AI / LLM Engineer (David): текст из hooks.py (набор ai), TG или email, CV из profiles/ai_engineer/
-  python responder.py --profile hr    → HR (Alina): фиксированный шаблон message_template.txt, только TG, всегда с PDF
+  python responder.py --profile hr    → HR another user: фиксированный шаблон message_template.txt, только TG, всегда с PDF
 
   --max-age-days N   писать только по постам не старше N дней (по умолчанию 3: по свежим постам отвечают в 1.5 раза чаще)
   --include-rf       не пропускать вакансии «только РФ / гражданство РФ / офис без удалёнки» (по умолчанию пропускаются)
